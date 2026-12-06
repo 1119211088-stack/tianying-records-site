@@ -27,7 +27,7 @@ jobs:
       - name: Unpack website
         run: |
           mkdir public
-          unzip tianying-production-20261205.zip -d public
+          unzip tianying-production-20261206.zip -d public
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Upload Pages artifact
