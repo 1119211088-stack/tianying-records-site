@@ -1,0 +1,62 @@
+.order-loading { display:none; }
+.direct-checkout body {
+  background:#080808;
+  min-height:100svh;
+}
+.direct-checkout .brand-aurora {
+  position:fixed; height:100%; z-index:0;
+  background:url('celestial-light.svg') center/cover no-repeat;
+}
+.direct-checkout .brand-aurora::before,.direct-checkout .brand-aurora::after,
+.direct-checkout :is(.intro, .site-header, .page, .player-bar, .skip-link, footer) { display:none !important; }
+.direct-checkout body:not(.is-purchase-open) .order-loading {
+  position:fixed; inset:0; display:grid; place-content:center; justify-items:center; gap:18px;
+  background:#080808aa; color:var(--site-ink);
+}
+.order-loading img { width:200px; }
+.order-loading a { padding:12px; text-decoration:underline; text-underline-offset:5px; }
+.direct-checkout .purchase-backdrop { background:#06060666; }
+.direct-checkout .purchase-drawer {
+  inset:50% auto auto 50%; width:min(100% - 32px,490px); max-height:calc(100dvh - 40px);
+  translate:-50% -50%; transform:none; padding:32px 34px;
+  border:1px solid #98734194; border-radius:16px;
+  background:radial-gradient(ellipse at 100% 0%,#35251688,transparent 60%),#12110f;
+  box-shadow:0 30px 95px #000a;
+  transition:opacity .18s; opacity:0; overscroll-behavior:contain;
+}
+.direct-checkout .is-purchase-open .purchase-drawer { opacity:1; }
+.direct-checkout .purchase-drawer>.eyebrow {
+  display:flex; align-items:center; gap:10px; margin:0 0 20px; color:var(--site-gold);
+  letter-spacing:.15em; font-size:13px; min-height:22px;
+}
+.direct-checkout .purchase-drawer>.eyebrow:before {
+  content:""; display:block; width:24px; height:24px; background:url("logo.svg") left center / auto 24px no-repeat;
+}
+.direct-checkout .purchase-close { top:20px; right:20px; font:300 27px/1 system-ui; }
+.direct-checkout .purchase-close:hover { background:var(--site-hover); }
+.direct-checkout .purchase-close:focus:not(:focus-visible) { outline:0; }
+.direct-checkout .purchase-cover { display:none; }
+.direct-checkout .purchase-drawer h2 {
+  font:500 clamp(26px,7vw,38px)/1.35 "Songti SC","Noto Serif CJK SC",serif;
+  margin:0; letter-spacing:.03em;
+}
+.direct-checkout .purchase-desc { margin:5px 0 0; }
+.direct-checkout .purchase-content { border-top:1px solid #755d3c80; padding-top:20px; margin-top:20px; gap:12px; }
+.direct-checkout .purchase-content h3 { font:500 19px/1.5 system-ui,sans-serif; letter-spacing:.02em; color:var(--site-gold); }
+.direct-checkout .purchase-empty { font-size:14px; line-height:1.8; }
+.direct-checkout .payment-methods { margin-top:10px; grid-template-columns:1fr; }
+.direct-checkout .payment-method { min-height:58px; border-radius:9px; background:#ebc47909; border-color:#795d38a1; }
+.direct-checkout .payment-method:hover { background:var(--site-hover); border-color:var(--site-gold); }
+.direct-checkout .payment-method:after { content:""; width:8px; height:8px; border-top:1.5px solid currentColor; border-right:1.5px solid currentColor; transform:rotate(45deg); margin-left:auto; margin-right:6px; color:var(--site-gold); }
+.direct-checkout .payment-method__mark { background:var(--site-metal); }
+.direct-checkout .purchase-done { color:var(--site-muted); background:none; border:0; padding:10px; margin-top:14px; font-weight:400; }
+.direct-checkout .purchase-done:hover { color:var(--site-focus); }
+.direct-checkout .payment-qr { margin:6px auto; }
+.direct-checkout .purchase-actions { grid-template-columns:repeat(auto-fit,minmax(128px,1fr)); }
+@media(max-width:520px) {
+  .direct-checkout .purchase-drawer { width:calc(100% - 24px); padding:24px 20px 14px; max-height:calc(100svh - 24px); }
+  .direct-checkout .purchase-close { top:12px; right:12px; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .direct-checkout .purchase-drawer { transition:none; }
+}

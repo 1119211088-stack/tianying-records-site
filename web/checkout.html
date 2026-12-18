@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="zh-CN" data-type="product" data-radius="soft" data-buttons="solid" data-motion>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0b0907" />
+    <meta name="site-kind" content="other" />
+    <meta name="page-type" content="product" />
+    <meta name="tianying-api" content="https://139.196.30.89.sslip.io" />
+    <meta
+      name="description"
+      content="天映音乐数字音乐合集，30 首场景配乐，每首试听 8 秒。整期下载 ¥29.9。"
+    />
+    <title>天映音乐 · 数字音乐合集</title>
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="天映音乐 · 数字音乐合集" />
+    <meta property="og:description" content="30 首场景配乐，每首试听 8 秒，整期下载 ¥29.9。" />
+    <meta property="og:url" content="https://soevan.cn/" />
+    <meta property="og:image" content="https://soevan.cn/assets/issue-01-artwork-wide.jpg" />
+    <meta property="og:image:width" content="2400" />
+    <meta property="og:image:height" content="1500" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="天映音乐 · 数字音乐合集" />
+    <meta name="twitter:description" content="30 首场景配乐，每首试听 8 秒，整期下载 ¥29.9。" />
+    <meta name="twitter:image" content="https://soevan.cn/assets/issue-01-artwork-wide.jpg" />
+    <link rel="canonical" href="https://soevan.cn/" />
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="stylesheet" href="taste-assets/assets/system.css" />
+    <link rel="stylesheet" href="taste-assets/assets/motion/motion.css" />
+    <link rel="stylesheet" href="black-gold.css?v=20261210" />
+    <link rel="stylesheet" href="styles.css?v=20261212-volume" />
+    <link rel="stylesheet" href="preview-volume.css" />
+    <style>
+      :root {
+        --p-bg: var(--site-black);
+        --p-surface: var(--site-surface);
+        --p-ink: var(--site-ink);
+        --p-muted: var(--site-muted);
+        --p-accent: var(--site-gold);
+        --p-accent-ink: #171108;
+        --p-action: var(--site-gold);
+        --p-action-ink: #171108;
+        --p-inv-bg: var(--site-black);
+        --p-inv-surface: var(--site-surface);
+        --p-inv-ink: var(--site-ink);
+        --p-inv-muted: var(--site-muted);
+        --p-inv-accent: var(--site-focus);
+        --p-inv-accent-ink: #171108;
+        --p-inv-action: var(--site-gold);
+        --p-inv-action-ink: #171108;
+        --bg: var(--p-bg);
+        --surface: var(--p-surface);
+        --ink: var(--p-ink);
+        --muted: var(--p-muted);
+        --accent: var(--p-accent);
+        --action: var(--p-action);
+        --action-ink: var(--p-action-ink);
+        --line: var(--site-line);
+        --line-strong: #715637;
+        --font-display: "Songti SC", "STSong", "Noto Serif SC", Georgia, serif;
+        --font-text: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+        --display-weight: 400;
+        --display-tracking: -0.035em;
+        --display-tracking-xl: -0.05em;
+      }
+    </style>
+    <link rel="stylesheet" href="purchase-gold.css?v=20261218-vinyl" />
+    <script>
+      const directParams = new URLSearchParams(location.search);
+      if (directParams.has("issue") || directParams.get("orders") === "1") {
+        document.documentElement.classList.add("direct-checkout");
+      }
+      document.documentElement.classList.add("page-loading");
+      window.setTimeout(function () {
+        document.documentElement.classList.remove("page-loading");
+        document.documentElement.classList.add("page-ready");
+      }, 2300);
+    </script>
+  </head>
+  <body class="brand-page">
+    <div class="brand-aurora" aria-hidden="true"></div>
+    <div class="intro" id="intro">
+      <div class="intro__aurora" aria-hidden="true"><span></span><span></span><span></span></div>
+      <div class="intro__grid" aria-hidden="true"></div>
+      <div class="intro__mark">
+        <img src="assets/tianying-music-logo.svg?v=celestial" width="360" height="72" alt="" />
+        <p>第 01 期 · 场景配乐合集</p>
+      </div>
+      <div class="intro__load" aria-hidden="true"><span></span></div>
+      <button class="intro__sound" id="intro-sound" type="button" hidden>开启声音</button>
+      <button class="intro__skip" id="intro-skip" type="button">跳过</button>
+    </div>
+    <audio id="intro-audio" src="assets/audio/intro-aurora.m4a" preload="auto"></audio>
+
+    <a class="skip-link" href="#catalog">跳至曲目</a>
+
+    <header class="site-header">
+      <a class="site-logo" href="./" aria-label="天映音乐首页">
+        <img src="assets/tianying-music-logo.svg?v=celestial" width="360" height="72" alt="天映音乐" />
+      </a>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="#issue">本期</a>
+        <a href="#catalog">曲目</a>
+        <a href="#schedule">发行</a>
+      </nav>
+      <label class="search" for="track-search">
+        <span>搜索</span>
+        <input id="track-search" type="search" autocomplete="off" placeholder="曲名或分类" />
+      </label>
+      <button
+        class="btn btn--primary site-buy"
+        type="button"
+        data-open-purchase
+        aria-haspopup="dialog"
+        aria-controls="purchase-drawer"
+      >
+        购买第一期
+      </button>
+    </header>
+
+    <main class="page" id="top">
+      <section class="hero" id="issue" data-enter aria-labelledby="hero-title">
+        <picture class="hero__art">
+          <source media="(max-width: 700px)" srcset="assets/issue-01-artwork-wide-800.jpg" />
+          <img src="assets/issue-01-artwork-wide-1600.jpg" alt="天映音乐第一期唱片封面" width="1600" height="1000" fetchpriority="high" />
+        </picture>
+        <div class="hero__copy">
+          <p class="eyebrow">天映音乐　/　第一期</p>
+          <h1 id="hero-title">场景配乐<br />精选集</h1>
+          <p class="hero__lead">短频潮音、撼世史诗、殿堂雅乐。<br />三种场景，各收录十首配乐。</p>
+          <div class="hero__actions">
+            <button class="btn btn--primary" id="play-all" type="button">试听全辑</button>
+            <button class="btn btn--secondary" type="button" data-open-purchase>整期购买 · ¥29.9</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="catalog" id="catalog" aria-labelledby="catalog-title">
+        <div class="catalog__head">
+          <div>
+            <p class="eyebrow">每首可试听 8 秒</p>
+            <h2 id="catalog-title">曲目目录</h2>
+          </div>
+          <p><span id="result-count">30</span> 首可试听</p>
+        </div>
+
+        <div class="catalog__tools">
+          <div class="filter-chips" aria-label="按分类筛选">
+            <button class="filter-chip is-active" type="button" data-category-filter="all" aria-pressed="true">全部</button>
+            <button class="filter-chip" type="button" data-category-filter="epic" aria-pressed="false">撼世史诗</button>
+            <button class="filter-chip" type="button" data-category-filter="elegant" aria-pressed="false">殿堂雅乐</button>
+            <button class="filter-chip" type="button" data-category-filter="short-video" aria-pressed="false">短频潮音</button>
+          </div>
+          <button class="play-list" id="play-filtered" type="button">播放当前列表</button>
+        </div>
+
+        <div class="track-list" id="track-list" aria-live="polite"></div>
+        <p class="empty-state" id="empty-state" hidden>没有找到匹配曲目。</p>
+      </section>
+
+      <section class="schedule" id="schedule" aria-labelledby="schedule-title">
+        <div>
+          <p class="eyebrow">发行节奏</p>
+          <h2 id="schedule-title">每周五晚发行</h2>
+        </div>
+        <dl>
+          <div><dt>每期</dt><dd>30 首</dd></div>
+          <div><dt>试听</dt><dd>8 秒 / 首</dd></div>
+        </dl>
+      </section>
+
+      <footer class="page-footer">
+        <span>© <span id="year">2026</span> 天映音乐</span>
+        <span>数字音乐合集 · 上海</span>
+      </footer>
+    </main>
+
+    <div class="player-bar" aria-label="试听播放器">
+      <div class="player-track">
+        <img src="assets/issue-01-artwork-square-800.jpg" width="800" height="800" alt="" />
+        <div><strong id="player-title">301</strong><span id="player-category">撼世史诗</span></div>
+      </div>
+      <div class="player-controls">
+        <button class="icon-button" id="player-prev" type="button" aria-label="上一首">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 4v12M15.5 4.5 7.2 10l8.3 5.5z"></path></svg>
+        </button>
+        <button class="player-toggle" id="player-toggle" type="button" aria-label="播放当前试听">
+          <svg class="player-toggle__play" viewBox="0 0 18 18" aria-hidden="true"><path d="M5 3.2v11.6L15 9Z" fill="currentColor"/></svg>
+          <svg class="player-toggle__pause" viewBox="0 0 18 18" aria-hidden="true"><path d="M4.5 3.5h3v11h-3zM10.5 3.5h3v11h-3z" fill="currentColor"/></svg>
+        </button>
+        <button class="icon-button" id="player-next" type="button" aria-label="下一首">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M15 4v12M4.5 4.5 12.8 10l-8.3 5.5z"></path></svg>
+        </button>
+      </div>
+      <div class="player-progress-wrap">
+        <label for="player-progress">试听进度</label>
+        <span id="player-current">0:00</span>
+        <input id="player-progress" type="range" min="0" max="8" step="0.1" value="0" />
+        <span>0:08</span>
+      </div>
+      <div class="preview-volume">
+        <button class="preview-volume__button" type="button" aria-label="试听音量" aria-controls="preview-volume-panel" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 9v6h4l5 4V5L7 9H3Z"/>
+            <path class="preview-volume__waves" d="M16 9a4 4 0 0 1 0 6m2.5-8.5a7.8 7.8 0 0 1 0 11"/>
+            <path class="preview-volume__muted" d="m16 10 4 4m0-4-4 4"/>
+          </svg>
+        </button>
+        <div class="preview-volume__panel" id="preview-volume-panel" hidden>
+          <label for="preview-volume-range">试听音量</label>
+          <input id="preview-volume-range" type="range" min="0" max="100" step="1" value="100">
+          <output for="preview-volume-range" aria-hidden="true">100%</output>
+        </div>
+      </div>
+      <span class="player-badge">8 秒试听</span>
+    </div>
+
+    <div class="order-loading">
+      <img src="logo.svg?v=celestial" alt="天映音乐" />
+      <p role="status">正在加载订单服务…</p>
+      <a href="./#catalog">返回发行目录</a>
+    </div>
+    <div class="purchase-backdrop" data-close-purchase></div>
+    <aside class="purchase-drawer" id="purchase-drawer" role="dialog" aria-modal="true" aria-labelledby="purchase-title" aria-hidden="true">
+      <button class="purchase-close" type="button" data-close-purchase aria-label="关闭购买栏">×</button>
+      <img class="purchase-cover" src="assets/issue-01-artwork-square-800.jpg" width="800" height="800" alt="天映音乐第一期合集封面" />
+      <p class="eyebrow">天映音乐</p>
+      <h2 id="purchase-title">购买第一期</h2>
+      <p class="purchase-desc">整期 30 首 ¥29.9。下单并完成付款后，经人工核验后，订单页会显示 7 天有效的整期压缩包下载链接。</p>
+      <div id="purchase-content" class="purchase-content" aria-live="polite"></div>
+      <button class="btn btn--secondary purchase-done" type="button" data-close-purchase>关闭购买栏</button>
+    </aside>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script type="module" src="taste-assets/assets/system.js"></script>
+    <script type="module" src="taste-assets/assets/motion/motion.js"></script>
+    <script src="preview-volume.js"></script>
+    <script src="script.js?v=20261218-vinyl"></script>
+  </body>
+</html>
