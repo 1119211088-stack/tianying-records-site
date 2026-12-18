@@ -31,6 +31,7 @@ jobs:
           unzip tianying-production-20261206.zip -d public
           unzip tianying-issues-22-25.zip -d public
           unzip tianying-issues-26-30.zip -d public
+          unzip -o tianying-issue-31.zip -d public
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Upload Pages artifact
