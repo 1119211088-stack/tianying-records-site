@@ -48,9 +48,10 @@ const issues = {
   "28": { title: "第二十八期", tracks: issue28Tracks, audio: "audio/issue-28/" },
   "29": { title: "第二十九期", tracks: issue29Tracks, audio: "audio/issue-29/" },
   "30": { title: "第三十期", tracks: issue30Tracks, audio: "audio/issue-30/" },
-  "31": { title: "第三十一期", tracks: issue31Tracks, audio: "audio/issue-31/" }
+  "31": { title: "第三十一期", tracks: issue31Tracks, audio: "audio/issue-31/" },
+  "32": { title: "第三十二期", tracks: issue32Tracks, audio: "audio/issue-32/" }
 };
-const latestIssue = "31";
+const latestIssue = "32";
 const latestEdition = issues[latestIssue];
 let issue = latestIssue;
 let filter = "all";

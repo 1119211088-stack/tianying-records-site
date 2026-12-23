@@ -443,7 +443,8 @@
     "issue-28": "第二十八期",
     "issue-29": "第二十九期",
     "issue-30": "第三十期",
-    "issue-31": "第三十一期"
+    "issue-31": "第三十一期",
+    "issue-32": "第三十二期"
   };
   var requestedIssue = "issue-" + checkoutParams.get("issue");
   var checkoutIssue = issueTitles[requestedIssue] ? requestedIssue : "issue-01";
